@@ -44,10 +44,10 @@ option.
             show = sdif | less
             diff = sdif | less
 
-    ~/.sdifrc
+    ~/.config/sdif/sdifrc
         option default -n --margin=4
 
-    ~/.cdifrc
+    ~/.config/cdif/cdifrc
         option default --mecab
 
     ~/.profile

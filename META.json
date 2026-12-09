@@ -4,7 +4,7 @@
       "Kazumasa Utashiro"
    ],
    "dynamic_config" : 0,
-   "generated_by" : "Minilla/v3.1.29, CPAN::Meta::Converter version 2.150010",
+   "generated_by" : "Minilla/v3.1.29, CPAN::Meta::Converter version 2.150013",
    "license" : [
       "perl_5"
    ],
@@ -43,7 +43,7 @@
       "runtime" : {
          "requires" : {
             "Command::Run" : "1.00",
-            "Getopt::EX" : "v1.25.0",
+            "Getopt::EX" : "4.00",
             "Getopt::EX::Hashed" : "1.0702",
             "Getopt::EX::termcolor" : "1.07",
             "IO::Divert" : "0",

@@ -20,7 +20,8 @@ Read `perldoc -m App::sdif::colors` to see the actual definition.
 
 Option B<--light> or B<--dark> is set by B<--autocolor> option which
 calls B<-Mtermcolor> module to determine the brightness of the
-terminal screen.  You can override them in your F<~/.sdifrc> like:
+terminal screen.  You can override them in your startup file
+(F<~/.config/sdif/sdifrc>, see L<sdif/STARTUP and MODULE>) like:
 
     option --light --cmy
     option --dark  --dark-cmy

@@ -1017,10 +1017,13 @@ Lines that do not look like diff output are passed through untouched.
 
 =head2 STARTUP and MODULE
 
-B<cdif> uses the Perl L<Getopt::EX> module, and reads the F<~/.cdifrc>
-file at startup if there is one.  You can define your own options and
-defaults there.  The next line enables the B<--mecab> option and adds
-a crossed-out effect to deleted words.
+B<cdif> uses the Perl L<Getopt::EX> module, and reads the startup file
+F<~/.config/cdif/cdifrc> if there is one, or else F<~/.config/cdifrc> or
+F<~/.cdifrc>, the first one found.  F<~/.config> is C<$XDG_CONFIG_HOME>
+when it is set and not empty.  You can define your own options and
+defaults there, as told in L<getoptex/RC FILE>.  The next line
+enables the B<--mecab> option and adds a crossed-out effect to deleted
+words.
 
     option default --mecab --cm DELETE=+X
 
@@ -1040,14 +1043,14 @@ B<--colormap> option.  See L<Getopt::EX::Colormap> for details.
 
 The standard module B<-Mcolors> is loaded by default, and defines
 several color maps for light and dark screens.  To use CMY colors on a
-dark screen, place the next line in your F<~/.cdifrc>.
+dark screen, place the next line in your startup file.
 
     option default --dark-cmy
 
 Option B<--autocolor> is defined in the B<default> module to call the
 L<Getopt::EX::termcolor> module.  It sets the B<--light> or B<--dark>
 option according to the brightness of the terminal screen.  You can
-set your preferred colors in F<~/.cdifrc> like this:
+set your preferred colors in your startup file like this:
 
     option --light --cmy
     option --dark  --dark-cmy
@@ -1453,6 +1456,12 @@ See L<App::sdif/GIT> for how to use the B<sdif> family under GIT.
 =item B<CDIFOPTS>
 
 Environment variable B<CDIFOPTS> is used to set default options.
+
+=item B<GETOPTEX_NO_USER_SETTINGS>
+
+The startup file is not read when this variable names C<cdif> in its
+list of program names, or is C<1> or C<*>.  See
+L<Getopt::EX::Long/ENVIRONMENT>.
 
 =item B<LESS>
 

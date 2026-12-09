@@ -1,7 +1,7 @@
 requires 'perl', '5.014';
 
 requires 'List::Util', '1.45';
-requires 'Getopt::EX', 'v1.25.0';
+requires 'Getopt::EX', '4.00';
 requires 'Getopt::EX::Hashed', '1.0702';
 requires 'Getopt::EX::termcolor', '1.07';
 requires 'Term::ANSIColor::Concise', '2.07';
