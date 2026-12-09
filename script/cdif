@@ -944,6 +944,8 @@ sub eval {
 
 ######################################################################
 
+=encoding utf-8
+
 =head1 NAME
 
 cdif - word context diff
@@ -1481,7 +1483,7 @@ Kazumasa Utashiro
 
 =head1 LICENSE
 
-Copyright 1992-2026 Kazumasa Utashiro
+Copyright © 1992-2026 Kazumasa Utashiro
 
 This library is free software; you can redistribute it and/or modify
 it under the same terms as Perl itself.

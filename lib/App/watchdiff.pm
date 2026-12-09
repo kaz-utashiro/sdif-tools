@@ -244,6 +244,8 @@ sub execute {
 
 =pod
 
+=encoding utf-8
+
 =head1 NAME
 
 watchdiff - repeat command and watch differences
@@ -265,7 +267,7 @@ L<https://github.com/kaz-utashiro/sdif-tools>
 
 =head1 LICENSE
 
-Copyright 2014- Kazumasa Utashiro
+Copyright © 2014-2026 Kazumasa Utashiro
 
 This library is free software; you can redistribute it and/or modify
 it under the same terms as Perl itself.

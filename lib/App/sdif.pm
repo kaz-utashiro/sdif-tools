@@ -22,7 +22,7 @@ sub usage {
 
 1;
 
-=encoding utf8
+=encoding utf-8
 
 =head1 NAME
 
@@ -104,7 +104,7 @@ Kazumasa Utashiro
 
 =head1 LICENSE
 
-Copyright 1992- Kazumasa Utashiro.
+Copyright © 1992-2026 Kazumasa Utashiro
 
 These commands and libraries are free software; you can redistribute
 it and/or modify it under the same terms as Perl itself.
